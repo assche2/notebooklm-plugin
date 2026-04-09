@@ -1,0 +1,18 @@
+{
+  "name": "local-notebooklm",
+  "description": "Local NotebookLM plugin marketplace",
+  "owner": {
+    "name": "local"
+  },
+  "plugins": [
+    {
+      "name": "notebooklm",
+      "description": "Automate Google NotebookLM: create notebooks, add sources, generate podcasts/quizzes/reports, download artifacts.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "local"
+      }
+    }
+  ]
+}

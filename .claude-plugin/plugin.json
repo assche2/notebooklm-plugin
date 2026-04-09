@@ -1,0 +1,16 @@
+{
+  "name": "notebooklm",
+  "description": "Automate Google NotebookLM: create notebooks, add sources, generate podcasts/quizzes/reports, download artifacts. Requires notebooklm-py CLI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "local"
+  },
+  "license": "MIT",
+  "keywords": [
+    "notebooklm",
+    "google",
+    "podcast",
+    "research",
+    "automation"
+  ]
+}
