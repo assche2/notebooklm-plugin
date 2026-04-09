@@ -1,8 +1,8 @@
 {
-  "name": "local-notebooklm",
-  "description": "Local NotebookLM plugin marketplace",
+  "name": "notebooklm-marketplace",
+  "description": "NotebookLM Claude Code plugin marketplace",
   "owner": {
-    "name": "local"
+    "name": "assche2"
   },
   "plugins": [
     {
@@ -11,7 +11,7 @@
       "version": "1.0.0",
       "source": "./",
       "author": {
-        "name": "local"
+        "name": "assche2"
       }
     }
   ]
